@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock F25 GT Neo Aspiradora-Fregona Aspiradora en Seco y Húmedo | 20.000 Pa Diseño Plano de 180° Autolimpiez Rulo antienredos Limpieza de Bordes'
-date: 2026-12-02 21:11:36
+date: 2026-12-03 21:31:24
 image: 'https://m.media-amazon.com/images/I/31FQTzuyA8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

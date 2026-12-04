@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Toshiba 43QV1563DG Televisor 43 Pulgadas QLED 4K UHD Smart TV sin Marcos HDR10 Dolby Audio Compatible con Alexa Gama 2026'
-date: 2026-11-21 04:11:28
+date: 2026-12-03 10:06:35
 image: 'https://m.media-amazon.com/images/I/411Gc7wyIvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H5WVJNS7-es Toshiba 43QV1563DG Televisor 43 Pulgadas QLED 4K UHD Smart...'
 sku: 'B0H5WVJNS7-es'
 tags: [ 'alexa','🇪🇸', ]
-actualPrice: 235.87 EUR
+actualPrice: 252.36 EUR
 currency: EUR
-price: 235.87
+price: 252.36
 comparePrice: 349.99 EUR
 prodname: 'Toshiba 43QV1563DG Televisor 43 Pulgadas QLED 4K UHD Smart TV sin Marcos HDR10 Dolby Audio Compatible con Alexa Gama 2026'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H5WVJNS7/?tag=tolees-21'
-descuento: '32.61'
-average: '261.62'
+descuento: '27.90'
+average: '259.305'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

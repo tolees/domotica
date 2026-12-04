@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock Qrevo S Pro Robot Aspirador Versión Mejorada del QV 35A Succión de 18500 Pa Base Todo en Uno 2 7L Bolsa para Polvo Sistema antienredos Evitación de Obstáculos Blanco'
-date: 2026-11-30 10:23:04
+date: 2026-12-03 16:10:27
 image: 'https://m.media-amazon.com/images/I/31ZdtqbPXnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GHN39ZGJ/?tag=tolees-21'
 descuento: '40.68'
-average: '356.04210526315825'
+average: '355.73950000000036'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
