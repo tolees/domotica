@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Echo Dot modelo de 2022 | Altavoz inteligente wifi y Bluetooth con sonido más potente y de mayor amplitud | Antracita con Acceso Anticipado a Alexa+'
-date: 2026-12-10 11:47:30
+date: 2026-12-11 12:09:30
 image: 'https://m.media-amazon.com/images/I/31B4IGJSyAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09B8X9RGM/?tag=tolees-21'
 descuento: '61.12'
-average: '37.984366197183455'
+average: '37.963426573426929'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

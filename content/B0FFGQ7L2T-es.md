@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock Qrevo Curv 2 Pro Robot Aspirador y Fregasuelos 25000 Pa | Zero-Enredos Lavado Agua 100°C Autolimpieza Evita Obstáculos Secado Automático para Pelo de Mascotas'
-date: 2026-12-08 12:42:01
+date: 2026-12-11 11:33:36
 image: 'https://m.media-amazon.com/images/I/31MDxLTG0sL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FFGQ7L2T/?tag=tolees-21'
 descuento: '31.29'
-average: '760.76294117647058'
+average: '748.99833333333334'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

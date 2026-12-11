@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Interruptor WiFi Inteligente de 2 Vías SONOFF MINIR4 4PCS mini Interruptor Inteligente Wifi Control APP control por voz，Funciona con Alexa Google Home Assistant.Certificación TUV （10A 2400W）.'
-date: 2026-11-26 19:12:14
+date: 2026-12-10 20:05:38
 image: 'https://m.media-amazon.com/images/I/31XiwTSYp3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C1GTGKQJ/?tag=tolees-21'
 descuento: '31.61'
-average: '32.097599999999964'
+average: '31.644444444444414'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4 | A60 800lm 8W Luz Ambiente Regulable 2200-6500K Control por App y Voz Compatible con Alexa Google y Apple Home'
-date: 2026-12-07 22:38:39
+date: 2026-12-10 21:02:15
 image: 'https://m.media-amazon.com/images/I/41vHYt7nQNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FJ8X8D1R/?tag=tolees-21'
 descuento: '35.72'
-average: '50.823333333333352'
+average: '49.990000000000016'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nuevo Amazon Echo Studio con cámara para el hogar: con inteligencia visual audio inmersivo 13 MP ideal para salones Acceso Anticipado a Alexa+ grafito'
-date: 2026-12-08 20:01:02
+date: 2026-12-10 18:25:19
 image: 'https://m.media-amazon.com/images/I/31F86m75BoL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DL1PYT2C/?tag=tolees-21'
 descuento: '28.85'
-average: '209.99'
+average: '203.74'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

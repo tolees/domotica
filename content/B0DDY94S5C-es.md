@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Echo Spot | Blanco + Tapo P100MA - Matter Mini Enchufe Inteligente compatible con Alexa - Kit de inicio de Hogar digital'
-date: 2026-12-07 22:20:35
+date: 2026-12-10 23:20:15
 image: 'https://m.media-amazon.com/images/I/312pa0ubVQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

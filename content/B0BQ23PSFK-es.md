@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Govee Lámpara de Pie LED RGBIC Lámpara Regulable 2700-6500K Color Plata | Matter y Alexa Compatible 16 Millones de Colores DIY 80+ Modos de Escena Sincronización Musical para Salón y Dormitorio'
-date: 2026-11-25 11:47:20
+date: 2026-12-11 08:35:00
 image: 'https://m.media-amazon.com/images/I/31mFA1F2gPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BQ23PSFK/?tag=tolees-21'
 descuento: '40.00'
-average: '60.847142857142863'
+average: '59.990000000000009'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

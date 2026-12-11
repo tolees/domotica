@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock Qrevo Edge 2 Flow Set Robot Aspirador Succión Extrema de 35000 Pa Blanco'
-date: 2026-12-10 11:47:02
+date: 2026-12-11 13:11:35
 image: 'https://m.media-amazon.com/images/I/31Yn19sz2SL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1RVDSGP/?tag=tolees-21'
 descuento: '33.37'
-average: '630.42857142857156'
+average: '628.33333333333337'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

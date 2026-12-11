@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Echo Show 8 última generación : pantalla HD de 8 7" con audio espacial blanco con Acceso Anticipado a Alexa+'
-date: 2026-12-07 08:36:42
+date: 2026-12-10 12:45:16
 image: 'https://m.media-amazon.com/images/I/21D5d4qzWPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DTQWYZFF/?tag=tolees-21'
 descuento: '50.00'
-average: '141.0071428571425'
+average: '138.939333333333'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
