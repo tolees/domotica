@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock Qrevo 2 Pro Robot Aspirador Succión Extrema de 25000 Pa Blanco | Mopa FlexiArm Secado con Aire Caliente a 45 °C autolimpieza a Alta Temperatura a 75 °C Sistema Doble antienredos.'
-date: 2026-12-13 14:04:11
+date: 2026-12-18 13:14:22
 image: 'https://m.media-amazon.com/images/I/31VrSwajzKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GZZTG9VS/?tag=tolees-21'
 descuento: '56.60'
-average: '304.67714285714283'
+average: '303.9675'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

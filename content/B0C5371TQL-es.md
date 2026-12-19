@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SONOFF ZBMINIL2 Interruptor Inteligente Zigbee sin Neutro 2 Vías Compatible con Alexa y Google Home 4 Uds'
-date: 2026-12-17 08:45:03
+date: 2026-12-18 12:01:25
 image: 'https://m.media-amazon.com/images/I/31vt60JVnyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5371TQL/?tag=tolees-21'
 descuento: '49.89'
-average: '48.535999999999987'
+average: '48.018076923076912'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

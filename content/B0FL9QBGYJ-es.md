@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nueva Amazon Alexa Tablet 8 4 GB de RAM 64 GB tablet compacta de 8 7″ con pantalla de gran nitidez batería de larga duración con Google Play diseñada para Alexa+ Grafito'
-date: 2026-12-14 18:50:31
+date: 2026-12-18 11:32:38
 image: 'https://m.media-amazon.com/images/I/31GQ3ARVWiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FL9QBGYJ/?tag=tolees-21'
 descuento: '50.43'
-average: '114.12374999999999'
+average: '114.11'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tapo L900-5 - Tira LED Inteligente WiFi Multicolor RGB Control App/Voz | Regulable. 16M de Colores. Efectos de Luz. No Requiere Hub. Cortable a Medida. Control por Voz Alexa/Google y App Tapo.'
-date: 2026-12-09 00:14:06
+date: 2026-12-18 21:57:19
 image: 'https://m.media-amazon.com/images/I/51Ke3XdfczL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B098FJ6LXB/?tag=tolees-21'
 descuento: '32.01'
-average: '19.373684210526118'
+average: '19.312564102563911'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

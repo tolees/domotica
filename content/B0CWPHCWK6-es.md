@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'tado° Termostato Inteligente - Starter Kit | termostato con cable y Bridge X aplicación y altavoz inteligente Alexa Siri Google Assistant instalación sencilla'
-date: 2026-11-30 11:47:42
+title: 'tado° Termostato Inteligente - Starter Kit | termostato con Cable y Bridge X aplicación y Altavoz Inteligente Alexa Siri Google Assistant instalación Sencilla'
+date: 2026-12-18 23:34:38
 image: 'https://m.media-amazon.com/images/I/41T-7ozVOML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ 'alexa','🇪🇸', ]
 actualPrice: 99.99 EUR
 currency: EUR
 price: 99.99
-comparePrice: 156.28 EUR
-prodname: 'tado° Termostato Inteligente - Starter Kit | termostato con cable y Bridge X aplicación y altavoz inteligente Alexa Siri Google Assistant instalación sencilla'
+comparePrice: 155.72 EUR
+prodname: 'tado° Termostato Inteligente - Starter Kit | termostato con Cable y Bridge X aplicación y Altavoz Inteligente Alexa Siri Google Assistant instalación Sencilla'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CWPHCWK6/?tag=tolees-21'
-descuento: '36.02'
-average: '107.37176470588236'
+descuento: '35.79'
+average: '106.96166666666666'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

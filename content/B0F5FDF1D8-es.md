@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nueva Amazon Alexa Tablet 11 8 GB de RAM 128 GB espectacular pantalla 2.5K de 11″ batería para todo el día con Google Play diseñada para Alexa+ Grafito'
-date: 2026-12-17 13:52:49
+date: 2026-12-18 15:55:43
 image: 'https://m.media-amazon.com/images/I/31g8z4+1FFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

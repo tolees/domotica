@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Amazon Echo Dot última gen. : altavoz inteligente compacto con sonido espectacular y controlador de Hogar digital para estudios dormitorios y despachos con Acceso Anticipado a Alexa+ grafito'
-date: 2026-12-08 12:12:49
+title: 'Amazon Echo Dot última generación Grafito | Altavoz inteligente compacto Con sonido espectacular Controlador de hogar digital Con acceso anticipado a Alexa+'
+date: 2026-12-18 23:05:02
 image: 'https://m.media-amazon.com/images/I/21oiRTj6FKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0GMKJ31QC-es Amazon Echo Dot última gen. : altavoz inteligente compacto...'
+slug: 'B0GMKJ31QC-es Amazon Echo Dot última generación Grafito | Altavoz...'
 sku: 'B0GMKJ31QC-es'
 tags: [ 'amazon','echo','🇪🇸', ]
-actualPrice: 54.99 EUR
+actualPrice: 54.46 EUR
 currency: EUR
-price: 54.99
+price: 54.46
 comparePrice: 104.99 EUR
-prodname: 'Amazon Echo Dot última gen. : altavoz inteligente compacto con sonido espectacular y controlador de Hogar digital para estudios dormitorios y despachos con Acceso Anticipado a Alexa+ grafito'
+prodname: 'Amazon Echo Dot última generación Grafito | Altavoz inteligente compacto Con sonido espectacular Controlador de hogar digital Con acceso anticipado a Alexa+'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GMKJ31QC/?tag=tolees-21'
-descuento: '47.62'
-average: '62.99'
+descuento: '48.13'
+average: '60.8575'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
