@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'roborock F25 Steam Aspiradora-Fregona a Vapor de 180 °C | Mopa a Vapor inalámbrica Succión de 25 000 Pa Autolimpieza a Alta Temperatura Diseño Plano de 180° Autonomía 80 min'
-date: 2026-12-21 13:03:45
+date: 2026-12-24 21:39:31
 image: 'https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

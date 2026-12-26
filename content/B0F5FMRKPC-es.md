@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Alexa Tablet 11 novedad 8 GB de RAM 128 GB Amatista | Pantalla 2 5K de 11″ Batería para todo el día Con Google Play Diseñada para Alexa+'
-date: 2026-12-22 09:50:39
+date: 2026-12-25 09:59:55
 image: 'https://m.media-amazon.com/images/I/31MOMqoOTOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

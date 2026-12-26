@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- TEMPORIZADOR – Crea listas de temporizadores de cuenta atrás para los aparatos electrónicos conectados
-- CONTROL REMOTO – Enciende y apaga instantáneamente los dispositivos conectados estés donde estés a través de la aplicación Tapo
-- CONTROL POR VOZ – Gestiona tu enchufe inteligente con comandos de voz a través de Amazon Alexa o el Asistente de Google
-- MODO AUSENTE – Enciende y apaga automáticamente los dispositivos a diferentes horas para dar la apariencia de que hay alguien en casa
-- MONITORIZACIÓN DE ENERGÍA– Controla el consumo de energía en tiempo real y el gasto energético a través de la aplicación Tapo
 - DISEÑO COMPACTO – Tamaño reducido para no bloquear las tomas de corriente adyacentes
+- MONITORIZACIÓN DE ENERGÍA– Controla el consumo de energía en tiempo real y el gasto energético a través de la aplicación Tapo
+- CONTROL REMOTO – Enciende y apaga instantáneamente los dispositivos conectados estés donde estés a través de la aplicación Tapo
+- TEMPORIZADOR – Crea listas de temporizadores de cuenta atrás para los aparatos electrónicos conectados
 - HORARIOS – Predefine horarios para gestionar automáticamente los dispositivos
+- CONTROL POR VOZ – Gestiona tu enchufe inteligente con comandos de voz a través de Amazon Alexa o el Asistente de Google
 - FÁCIL INSTALACIÓN Y USO – No se necesita un hub, se configura rápidamente y se gestiona fácilmente a través de la aplicación gratuita
+- MODO AUSENTE – Enciende y apaga automáticamente los dispositivos a diferentes horas para dar la apariencia de que hay alguien en casa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKWC8LT9{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Echo Dot 5.ª gen. Azul marino | Altavoz inteligente Bluetooth Wifi Con sonido más potente y de mayor amplitud Con acceso anticipado a Alexa+'
-date: 2026-12-23 07:21:54
+date: 2026-12-25 21:37:04
 image: 'https://m.media-amazon.com/images/I/21ZuBaP6HiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09B8RF4PY/?tag=tolees-21'
 descuento: '61.52'
-average: '38.195608108108104'
+average: '38.148066666666665'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

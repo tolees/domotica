@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Echo Show 11 última generación Pantalla Full HD 11" Blanco | Más espacio de interfaz Audio espacial Videollamadas con encuadre automático Hogar digital Con acceso anticipado a Alexa+'
-date: 2026-12-17 21:25:34
+date: 2026-12-25 06:21:10
 image: 'https://m.media-amazon.com/images/I/31f-tqGceSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DTQDPW1X/?tag=tolees-21'
 descuento: '33.33'
-average: '179.78947368420992'
+average: '179.79627118644009'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

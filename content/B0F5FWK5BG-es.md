@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Alexa Tablet 11 novedad 8 GB de RAM 64 GB Amatista | Pantalla 2 5K de 11″ Batería para todo el día Con Google Play Diseñada para Alexa+'
-date: 2026-12-23 01:49:40
+date: 2026-12-25 04:50:34
 image: 'https://m.media-amazon.com/images/I/31MOMqoOTOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F5FWK5BG/?tag=tolees-21'
 descuento: '39.70'
-average: '199.33'
+average: '199.2475'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

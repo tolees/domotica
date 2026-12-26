@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Blink Cámara con foco cableada Arc 2K+ con 2 cámaras Mini 2K+ y soporte | Cámara de seguridad inteligente audio bidireccional visión nocturna detección de movimiento compatible con Alexa'
-date: 2026-12-20 08:54:43
+date: 2026-12-25 21:50:39
 image: 'https://m.media-amazon.com/images/I/21C3L4iPwkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
