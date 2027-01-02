@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Echo Dot 5.ª gen. Antracita | Altavoz inteligente Bluetooth Wifi Con sonido más potente y de mayor amplitud Con acceso anticipado a Alexa+'
-date: 2026-12-31 21:51:52
+date: 2027-01-02 09:54:34
 image: 'https://m.media-amazon.com/images/I/31B4IGJSyAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09B8X9RGM/?tag=tolees-21'
 descuento: '61.12'
-average: '37.812666666667013'
+average: '37.793973509934119'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

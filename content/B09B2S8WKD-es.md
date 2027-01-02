@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Echo Show 5 última generación Antracita | Pantalla táctil compacta Sonido nítido Videollamadas Control del Hogar digital Con acceso anticipado a Alexa+'
-date: 2026-12-25 07:24:19
+date: 2027-01-02 15:52:50
 image: 'https://m.media-amazon.com/images/I/319GdgSqWzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09B2S8WKD/?tag=tolees-21'
 descuento: '45.84'
-average: '73.068166666666841'
+average: '72.979395604395776'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
